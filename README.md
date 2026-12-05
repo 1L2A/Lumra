@@ -1,6 +1,9 @@
 # Lumra 🌱
 ### A Smarter Way to Organize Your Daily Life
 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e8b8b24-cbba-4ec1-9dc9-6e958df45432" />
+
 ## Overview
 
 **Lumra** is a mobile application designed to support individuals with ADHD (Attention-Deficit/Hyperactivity Disorder) in managing their daily routines, improving productivity, and staying organized.
