@@ -1,16 +1,48 @@
-# lumra_project
+# Lumra 🌱
+### A Smarter Way to Organize Your Daily Life
 
-A new Flutter project.
+## Overview
 
-## Getting Started
+**Lumra** is a mobile application designed to support individuals with ADHD (Attention-Deficit/Hyperactivity Disorder) in managing their daily routines, improving productivity, and staying organized.
 
-This project is a starting point for a Flutter application.
+The application aims to simplify everyday tasks through an intuitive user experience, smart assistance, and personalized organizational tools.
 
-A few resources to get you started if this is your first Flutter project:
+## Problem Statement
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+People with ADHD may experience challenges with time management, task prioritization, focus, and maintaining consistent daily routines.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Lumra aims to address these challenges by providing a structured and accessible digital environment that makes daily organization easier.
+
+## Key Features
+
+- **Task Management:** Organize and manage daily tasks.
+- **AI-Powered Chatbot:** Get assistance through an integrated AI chatbot.
+- **User-Friendly Interface:** Navigate an intuitive and accessible mobile experience.
+- **Productivity Support:** Simplify daily planning and organization.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform mobile development |
+| Dart | Application programming language |
+| Firebase | Backend services and data management |
+| Gemini API | AI-powered chatbot integration |
+| Figma | UI/UX design and prototyping |
+
+## Project Goals
+
+- Improve daily organization and productivity.
+- Provide a supportive digital experience for individuals with ADHD.
+- Make task management and routine planning more accessible.
+- Explore AI integration to enhance user assistance.
+
+## Future Improvements
+
+- Enhance personalization and recommendations.
+- Expand AI-powered assistance.
+- Introduce additional productivity and routine management tools.
+
+## Acknowledgments
+
+Developed as a university project.
